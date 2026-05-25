@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="./assets/images/favicon/favicon.ico"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.46.0/tabler-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.css"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./assets/css/theme.min.css" />
+
+    <title>Warung Sembako Emi - Katalog Harga Sembako</title>
+  </head>
+
+  <body>
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background-color: white;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <div class="pt-5">
+        <div class="container">
+          <div class="flex flex-wrap w-full items-center justify-between">
+            <div class="lg:w-1/6 md:w-1/2 w-2/5">
+              <a class="navbar-brand" href="./index.html">
+                <span
+                  style="
+                    font-size: 30px;
+                    font-weight: 900;
+                    color: #111;
+                    white-space: nowrap;
+                  "
+                  >Warung Sembako Emi</span
+                >
+              </a>
+            </div>
+            <div class="lg:w-4/5 text-end md:w-1/2 w-3/5">
+              <div class="flex gap-7 items-center justify-end">
+                <style>
+                  .menu-warung {
+                    color: #333;
+                    text-decoration: none;
+                    padding: 8px 18px;
+                    border-radius: 8px;
+                    display: inline-block;
+                    transition: all 0.2s ease-in-out;
+                  }
+
+                  .menu-warung:hover {
+                    background-color: #16a34a;
+                    color: #ffffff;
+                  }
+                </style>
+
+                <div
+                  class="hidden lg:flex items-center"
+                  style="gap: 15px; font-weight: 600; font-size: 16px"
+                >
+                  <a href="./index.html" class="menu-warung">Beranda</a>
+                  <a href="#produk" class="menu-warung">Produk</a>
+                  <a href="#daftar-harga" class="menu-warung">Daftar Harga</a>
+                  <a href="#kontak" class="menu-warung">Kontak</a>
+                </div>
+                <div class="lg:hidden leading-none">
+                  <button
+                    class="collapsed"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#navbar-default"
+                    aria-controls="navbar-default"
+                    aria-label="Buka menu"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="icon icon-tabler icon-tabler-menu-2 text-gray-800"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                      <path d="M4 6l16 0" />
+                      <path d="M4 12l16 0" />
+                      <path d="M4 18l16 0" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav
+        class="navbar relative navbar-expand-lg lg:flex lg:flex-wrap items-center content-between text-black navbar-default"
+        aria-label="Menu utama"
+      >
+        <div class="container max-w-7xl mx-auto w-full xl:px-4 lg:px-0">
+          <div
+            class="offcanvas offcanvas-left lg:visible"
+            tabindex="-1"
+            id="navbar-default"
+          >
+            <div class="offcanvas-header pb-1">
+              <a href="./index.html" class="text-xl font-bold text-gray-900"
+                >Warung Sembako Emi</a
+              >
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Tutup menu"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="icon icon-tabler icon-tabler-x text-gray-700"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M18 6l-12 12" />
+                  <path d="M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div class="offcanvas-body lg:hidden">
+              <div class="flex flex-col gap-2 font-semibold">
+                <a href="./index.html" class="menu-warung">Beranda</a>
+                <a href="#produk" class="menu-warung">Produk</a>
+                <a href="#daftar-harga" class="menu-warung">Daftar Harga</a>
+                <a href="#kontak" class="menu-warung">Kontak</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="mt-8">
+        <div class="container">
+          <div class="rounded-lg bg-green-50 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 items-stretch">
+              <div class="p-8 lg:p-14 flex flex-col gap-6">
+                <div class="flex flex-col gap-3">
+                  <h1
+                    class="text-gray-900 text-3xl lg:text-5xl font-bold leading-tight"
+                  >
+                    Belanja Kebutuhan Sembako Lebih Mudah
+                  </h1>
+                  <p class="text-md text-gray-700 leading-relaxed">
+                    Cek harga kebutuhan harian seperti tepung, gula, minyak
+                    goreng, mie instan, kecap, saus, dan produk kebersihan rumah
+                    tangga.
+                  </p>
+                </div>
+                <div>
+                  <a
+                    href="#daftar-harga"
+                    class="btn inline-flex items-center gap-x-2 bg-gray-800 text-white border-gray-800 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-gray-900 hover:border-gray-900 active:bg-gray-900 active:border-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300"
+                  >
+                    Lihat Daftar Harga
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="icon icon-tabler icon-tabler-arrow-right inline-block"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      stroke-width="2"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                      <path d="M5 12l14 0" />
+                      <path d="M13 18l6 -6" />
+                      <path d="M13 6l6 6" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div
+                class="min-h-[260px] lg:min-h-full"
+                role="img"
+                aria-label="Bahan sembako Warung Sembako Emi"
+                style="
+                  background-image: url(&quot;./assets/images/slider/slider-2.jpg&quot;);
+                  background-size: cover;
+                  background-position: right center;
+                  background-repeat: no-repeat;
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8" data-aos="fade-up">
+        <div class="container">
+          <div class="flex flex-wrap">
+            <div class="w-full mb-6">
+              <h2 class="text-lg">Kategori Pilihan</h2>
+            </div>
+          </div>
+          <div class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
+            <a
+              href="#daftar-harga"
+              class="relative rounded-lg break-words border bg-white border-gray-300 transition duration-75 hover:transition hover:duration-500 ease-in-out hover:border-green-600 hover:shadow-md"
+            >
+              <div class="py-8 px-4 text-center">
+                <img
+                  src="New Assets/Kategori Pilihan/Tepung dan Bahan Kue.png"
+                  alt="Tepung dan bahan kue"
+                  class="mb-3 m-auto"
+                />
+                <div class="text-base">Tepung &amp; Bahan Kue</div>
+              </div>
+            </a>
+            <a
+              href="#daftar-harga"
+              class="relative rounded-lg break-words border bg-white border-gray-300 transition duration-75 hover:transition hover:duration-500 ease-in-out hover:border-green-600 hover:shadow-md"
+            >
+              <div class="py-8 px-4 text-center">
+                <img
+                  src="New Assets/Kategori Pilihan/Gula dan Kopi.png"
+                  alt="Gula dan kopi"
+                  class="mb-3 m-auto"
+                />
+                <div class="text-base">Gula &amp; Kopi</div>
+              </div>
+            </a>
+            <a
+              href="#daftar-harga"
+              class="relative rounded-lg break-words border bg-white border-gray-300 transition duration-75 hover:transition hover:duration-500 ease-in-out hover:border-green-600 hover:shadow-md"
+            >
+              <div class="py-8 px-4 text-center">
+                <img
+                  src="New Assets/Kategori Pilihan/Mie dan Bihun.png"
+                  alt="Mie dan bihun"
+                  class="mb-3 m-auto"
+                />
+                <div class="text-base">Mie &amp; Bihun</div>
+              </div>
+            </a>
+            <a
+              href="#daftar-harga"
+              class="relative rounded-lg break-words border bg-white border-gray-300 transition duration-75 hover:transition hover:duration-500 ease-in-out hover:border-green-600 hover:shadow-md"
+            >
+              <div class="py-8 px-4 text-center">
+                <img
+                  src="New Assets/Kategori Pilihan/Minyak dan Saus.png"
+                  alt="Minyak dan saus"
+                  class="mb-3 m-auto"
+                />
+                <div class="text-base">Minyak &amp; Saus</div>
+              </div>
+            </a>
+            <a
+              href="#daftar-harga"
+              class="relative rounded-lg break-words border bg-white border-gray-300 transition duration-75 hover:transition hover:duration-500 ease-in-out hover:border-green-600 hover:shadow-md"
+            >
+              <div class="py-8 px-4 text-center">
+                <img
+                  src="New Assets/Kategori Pilihan/Sabun dan Kebersihan.png"
+                  alt="Sabun dan kebersihan"
+                  class="mb-3 m-auto"
+                />
+                <div class="text-base">Sabun &amp; Kebersihan</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="produk" class="lg:my-14 my-8" data-aos="fade-up">
+        <div class="container">
+          <div class="flex flex-wrap">
+            <div class="w-full mb-6">
+              <h2 class="text-lg">Produk Unggulan</h2>
+            </div>
+          </div>
+          <div class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Indomie All Variant.jpg"
+                    alt="Indomie All Variant"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Mie &amp; Bihun</small>
+                  <h3 class="text-base truncate">Indomie All Variant</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp4.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Minyak Sunco 2L.png"
+                    alt="Minyak Sunco 2L"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Minyak &amp; Saus</small>
+                  <h3 class="text-base truncate">Minyak Sunco 2L</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp44.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Gula Pasir 1 kg.png"
+                    alt="Gula Pasir 1kg"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Gula &amp; Kopi</small>
+                  <h3 class="text-base truncate">Gula Pasir 1kg</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp19.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Tepung Segitiga Biru 1 Kg.png"
+                    alt="Tepung Segitiga Biru 1kg"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Tepung &amp; Bahan Kue</small>
+                  <h3 class="text-base truncate">Tepung Segitiga Biru 1kg</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp13.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Sunlight 650g.png"
+                    alt="Sunlight 650g"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Sabun &amp; Kebersihan</small>
+                  <h3 class="text-base truncate">Sunlight 650g</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp13.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Rinso Liquid 700ml.png"
+                    alt="Rinso Liquid 700ml"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Sabun &amp; Kebersihan</small>
+                  <h3 class="text-base truncate">Rinso Liquid 700ml</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp16.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Pop Mie.png"
+                    alt="Pop Mie"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Mie &amp; Bihun</small>
+                  <h3 class="text-base truncate">Pop Mie</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp6.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="relative rounded-lg break-words border bg-white border-gray-300 card-product"
+            >
+              <div class="flex-auto p-4">
+                <div class="text-center flex justify-center">
+                  <img
+                    src="New Assets/Produk Unggulan/Kecap Bango Refill.jpg"
+                    alt="Kecap Bango Refill"
+                    class="w-full h-auto"
+                  />
+                </div>
+                <div class="flex flex-col gap-3 pt-4">
+                  <small class="text-gray-500">Minyak &amp; Saus</small>
+                  <h3 class="text-base truncate">Kecap Bango Refill</h3>
+                  <div class="flex justify-between items-center gap-3">
+                    <span class="text-gray-900 font-semibold">Rp10.000</span>
+                    <a
+                      href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                      target="_blank"
+                      class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                      >Tanya Stok</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="daftar-harga" class="lg:my-14 my-8" data-aos="fade-up">
+        <div class="container">
+          <div class="flex flex-col gap-6">
+            <div>
+              <h2 class="text-lg">Daftar Harga</h2>
+              <p class="text-gray-600 mt-2">
+                Daftar ringkas kebutuhan sembako dan perlengkapan harian.
+              </p>
+            </div>
+            <div class="grid gap-4 grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+              <div class="rounded-lg border border-gray-300 bg-white p-5">
+                <h3 class="text-base font-semibold mb-4">
+                  Tepung &amp; Bahan Kue
+                </h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex justify-between gap-4">
+                    <span>Tepung Segitiga Biru</span><strong>Rp13.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Tepung Cakra Kembar</span><strong>Rp14.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Tepung Beras Rose Brand</span><strong>Rp9.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Baking Powder</span><strong>Rp6.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Fermipan</span><strong>Rp5.500</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-lg border border-gray-300 bg-white p-5">
+                <h3 class="text-base font-semibold mb-4">Gula &amp; Kopi</h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex justify-between gap-4">
+                    <span>Gulaku 1kg</span><strong>Rp19.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>GMP 1kg</span><strong>Rp19.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Kapal Api 150g</span><strong>Rp25.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Gula Merah</span><strong>Rp5.000</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-lg border border-gray-300 bg-white p-5">
+                <h3 class="text-base font-semibold mb-4">Mie &amp; Bihun</h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex justify-between gap-4">
+                    <span>Indomie</span><strong>Rp4.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Pop Mie</span><strong>Rp6.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Sakura</span><strong>Rp2.500</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Bihun Jagung</span><strong>Rp9.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Nutrijell</span><strong>Rp2.500</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-lg border border-gray-300 bg-white p-5">
+                <h3 class="text-base font-semibold mb-4">Minyak &amp; Saus</h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex justify-between gap-4">
+                    <span>Sunco 2L</span><strong>Rp44.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Tropical 1L</span><strong>Rp22.500</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Kecap Bango</span><strong>Rp10.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Saus 2 Belibis</span><strong>Rp9.000</strong>
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-lg border border-gray-300 bg-white p-5">
+                <h3 class="text-base font-semibold mb-4">
+                  Sabun &amp; Kebersihan
+                </h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex justify-between gap-4">
+                    <span>Rinso Liquid</span><strong>Rp16.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>So Klin Liquid</span><strong>Rp18.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Sunlight 650g</span><strong>Rp13.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Mama Lemon</span><strong>Rp5.000</strong>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Molto</span><strong>Rp15.000</strong>
+                  </li>
+                </ul>
+              </div>
+              <div
+                id="kontak"
+                class="rounded-lg border border-green-200 bg-green-50 p-5"
+              >
+                <h3 class="text-base font-semibold mb-4">Catatan</h3>
+                <p class="text-gray-700 mb-5">
+                  Harga dapat berubah sewaktu-waktu. Hubungi WhatsApp untuk
+                  memastikan stok dan harga terbaru.
+                </p>
+                <a
+                  href="https://wa.me/6281282636176?text=Halo%20saya%20mau%20pesan"
+                  target="_blank"
+                  class="btn inline-flex items-center gap-x-2 bg-green-600 text-white border-green-600 disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-green-700 hover:border-green-700 active:bg-green-700 active:border-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                  >Hubungi WhatsApp</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-200 py-8">
+      <div class="container">
+        <div
+          class="flex flex-col md:flex-row gap-4 md:items-center md:justify-between"
+        >
+          <div>
+            <h2 class="text-lg mb-2">Warung Sembako Emi</h2>
+            <p class="text-gray-600">
+              Katalog harga sembako lokal untuk kebutuhan harian keluarga.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 font-semibold">
+            <a href="./index.html" class="hover:text-green-600">Beranda</a>
+            <a href="#produk" class="hover:text-green-600">Produk</a>
+            <a href="#daftar-harga" class="hover:text-green-600"
+              >Daftar Harga</a
+            >
+            <a href="#kontak" class="hover:text-green-600">Contact</a>
+          </div>
+        </div>
+        <div class="border-t py-4 mt-6 border-gray-300">
+          <span class="text-sm text-gray-500"
+            >©
+            <span id="copyright">
+              <script>
+                document
+                  .getElementById("copyright")
+                  .appendChild(
+                    document.createTextNode(new Date().getFullYear()),
+                  );
+              </script>
+            </span>
+            Warung Sembako Emi.</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.min.js"></script>
+
+    <script src="./assets/js/theme.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: false, // Udah diubah jadi false biar animasinya jalan terus tiap di-scroll
+        duration: 800, // Kecepatan munculnya animasi (800ms)
+      });
+    </script>
+  </body>
+</html>
